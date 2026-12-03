@@ -30,13 +30,13 @@ These terms are governed by the laws of the jurisdiction in which I reside, with
 
 ---
 
-## Strength App
+## Groundwork
 
-The following additional terms apply to Strength App (strength-app.hyuji.dev).
+The following additional terms apply to Groundwork: the website (groundwork.hyuji.dev) and the iPhone app, Groundwork Athlete.
 
 ### Acceptance
 
-Access to this app is by invitation — your coach or the app owner sets up your account. By using the app, you agree to these terms.
+Coaches can create an account themselves. Athletes join by invitation from their coach. By using the app, you agree to these terms.
 
 ### Medical disclaimer
 
@@ -56,7 +56,7 @@ This app is provided as-is. To the extent permitted by law, we aren't liable for
 
 ### Termination
 
-Your coach or the app owner may suspend or remove your access at any time, for any reason, including if these terms are violated.
+Your coach or the app owner may suspend or remove your access at any time, for any reason, including if these terms are violated. You can delete your own account at any time (athletes from Settings, coaches from the Account page); see the Privacy Policy.
 
 ## Changes to these terms
 

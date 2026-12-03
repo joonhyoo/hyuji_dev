@@ -30,35 +30,53 @@ hyuji.dev itself collects no personal data, so there is nothing to retain or del
 
 ---
 
-## Strength App
+## Groundwork
 
-Strength App (strength-app.hyuji.dev) is a small training-log tool used by a coach and their athletes. Access is invite-only — there's no public sign-up, and every account is set up individually by the coach/owner.
+Groundwork is a training-log tool for coaches and their athletes. It has a website (groundwork.hyuji.dev) and an iPhone app, Groundwork Athlete. Coaches can create an account themselves. Athletes can only join from an invite sent by their coach.
 
 ### What we collect
 
-- Your name and email address
-- Workout, exercise, and performance data you or your coach enter (sets, reps, weights, and related notes)
+- Your name and email address.
+- Your password, if you set one. It is stored only as a secure hash; we can't read it.
+- The training data you or your coach enter: programs, workouts, sets, reps, weights, times, distances and notes.
+- If you skip or swap an exercise, the reason you choose (for example "Pain or injury") and any note you add.
 
 ### Why
 
-This information exists to run the coaching relationship: so your coach can build your programs and track your progress, and so you can see your own training history.
+This information exists to run the coaching relationship: so your coach can build your programs and follow your progress, and so you can see your own training history and records.
 
 ### Who sees it
 
-- Your assigned coach can see your training data.
-- A small number of service providers run the app: Supabase (authentication and database hosting), Resend (sending login codes by email), and Vercel (application hosting). These providers process data on our behalf and don't use it for their own purposes.
+- Your coach can see your training data, including skip and swap reasons and notes.
+- A small number of service providers run the app: Supabase (sign-in and database hosting), Resend (sending sign-in and confirmation codes by email) and Vercel (website hosting). They process data on our behalf and don't use it for their own purposes.
+- If your coach adds a YouTube demo video to an exercise, it plays from YouTube when you open it, and YouTube's own privacy policy applies to that video.
 
-### How long we keep it
+### What the iPhone app stores on your phone
 
-We keep your data as long as your account is active. If you'd like your data deleted, email joon[at]hyuji.dev and we'll remove it.
+- Your sign-in session, in the phone's secure storage, so you stay signed in.
+- A copy of your recent training weeks, so the app opens and works without a signal.
+- Changes you make while offline, until they reach our server. Unsent changes are discarded after 14 days.
+
+Signing out removes the sign-in session. Deleting your account removes everything the app keeps on the phone.
+
+### Cookies, analytics and tracking
+
+The website uses cookies only to keep you signed in. Neither the website nor the app runs analytics, advertising or tracking, and we don't sell or share your data.
+
+### How long we keep it, and deleting it
+
+We keep your data while your account is active.
+
+- Athletes can delete their account at any time: in the app, You → Settings → Delete account; on the website, Profile → Settings → Delete account. After you confirm with a code we email you, your account and all your training data are deleted straight away. This can't be undone.
+- Coaches can delete their account from the Account page on the website, after confirming with a code we email you. Your programs, exercises and invites are deleted straight away. Your athletes keep their accounts and training history, but they're no longer connected to you.
 
 ### Security
 
-We take reasonable measures to protect your data, but no online service can guarantee complete security.
+Data is sent over encrypted connections. We take reasonable measures to protect it, but no online service can guarantee complete security.
 
 ### Children
 
-This app doesn't have open registration. Every account is set up directly by the coach, who is responsible for who they add. If you have questions about a minor's account, contact us below.
+Athletes join only by invitation from their coach, and the coach is responsible for who they invite. If you have questions about a minor's account, contact us below.
 
 ## Changes to this policy
 
