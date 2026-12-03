@@ -1,10 +1,10 @@
 name: Deploy to GitHub Pages
 
 on:
-  # Trigger the workflow every time you push to the `main` branch
-  # Using a different branch name? Replace `main` with your branch’s name
+  # Deploy only from `blogs` (main + blog posts), so main stays free of posts. Changes that
+  # aren't posts go to main, then main is merged into blogs to publish them.
   push:
-    branches: [ main, blogs ]
+    branches: [ blogs ]
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 
