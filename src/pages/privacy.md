@@ -64,7 +64,7 @@ Signing out removes your sign-in session and the copy of your data. If you have 
 
 ### Cookies, analytics and tracking
 
-The website uses cookies only to keep you signed in and to reopen the page you were last on. It also keeps a copy of some of your data in your browser's storage so pages load faster, and clears it when you log out. Neither the website nor the app runs analytics, advertising or tracking, and we don't sell or share your data.
+The website uses cookies only to keep you signed in and to reopen the page you were last on. It also keeps a copy of some of your data in your browser's storage so pages load faster, and clears it when you log out. Neither the website nor the app runs analytics, advertising or tracking, and we don't sell your data or share it for advertising.
 
 ### How long we keep it, and deleting it
 
