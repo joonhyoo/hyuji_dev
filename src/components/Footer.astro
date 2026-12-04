@@ -13,11 +13,6 @@ const social = [
     account: 'joonhyoo'
   },
 ];
-
-const legal = [
-  { href: '/terms/', label: 'Terms of Service' },
-  { href: '/privacy/', label: 'Privacy Policy' },
-];
 ---
 
 <footer class="border-t border-border mt-16 py-8 text-sm">
@@ -39,14 +34,6 @@ const legal = [
               <span class="sr-only">{item.label}</span>
               <span>{item.account}</span>
             </a>
-          </li>
-        ))
-      }
-      <li class="w-px h-5 bg-border" aria-hidden="true"></li>
-      {
-        legal.map((item) => (
-          <li>
-            <a href={item.href} class="text-[0.85rem] text-muted">{item.label}</a>
           </li>
         ))
       }
