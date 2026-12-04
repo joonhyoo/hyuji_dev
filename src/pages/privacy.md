@@ -73,6 +73,8 @@ We keep your data while your account is active.
 - Athletes can delete their account at any time: in the app, You → Settings → Delete account; on the website, Profile → Settings → Delete account. After you confirm with a code we email you, your account and all your training data are deleted straight away. This can't be undone.
 - Coaches can delete their account from the Account page on the website, after confirming with a code we email you. Your programs and invites are deleted straight away, and so are your exercises, except any that an athlete's training history uses: those stay, no longer linked to you, so the athlete can still see what they did. Your athletes keep their accounts and training history, but they're no longer connected to you.
 
+We don't keep backups of the database, so deleted data is gone for good. Our website host keeps short-lived server logs that record your account ID (not your name, email or training data) when you use the app; they're deleted automatically within a day.
+
 ### Security
 
 Data is sent over encrypted connections. We take reasonable measures to protect it, but no online service can guarantee complete security.
