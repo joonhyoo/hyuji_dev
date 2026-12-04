@@ -34,11 +34,11 @@ This app is provided as-is, without warranties of any kind. To the extent permit
 
 ## Termination
 
-Your coach or the app owner may suspend or remove your access at any time, for any reason, including if these terms are violated. You can delete your own account at any time (athletes from Settings, coaches from the Account page); see the [Privacy Policy](/groundwork/privacy/).
+We or your coach may suspend or remove your access at any time, for any reason, including if these terms are violated. You can delete your own account at any time (athletes from Settings, coaches from the Account page); see the [Privacy Policy](/groundwork/privacy/).
 
 ## Governing law
 
-These terms are governed by the laws of the jurisdiction in which the app owner resides, without regard to conflict-of-law rules.
+These terms are governed by the laws of Victoria, Australia, and you agree to the non-exclusive jurisdiction of its courts.
 
 ## Changes to these terms
 
