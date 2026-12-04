@@ -57,7 +57,7 @@ function getThumbnail(path: string) {
                 ))}
               </ul>
             )}
-            {(project.data.github || project.data.live) && (
+            {(project.data.github || project.data.live || project.data.privacy || project.data.terms) && (
               <div class="flex gap-4 mt-4">
                 <h2>Links</h2>
                 {project.data.github && (
@@ -79,6 +79,12 @@ function getThumbnail(path: string) {
                   >
                     Live
                   </a>
+                )}
+                {project.data.privacy && (
+                  <a href={project.data.privacy} class="text-sm">Privacy Policy</a>
+                )}
+                {project.data.terms && (
+                  <a href={project.data.terms} class="text-sm">Terms of Service</a>
                 )}
               </div>
             )}
