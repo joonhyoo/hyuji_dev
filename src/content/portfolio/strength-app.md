@@ -1,8 +1,8 @@
 ---
-title: strength-app
+title: Groundwork
 summary: A Full-Stack PWA, built to replace traditional spreadsheets and paper. Serving as a digital platform for program delivery, workout tracking, and built with a focus on the user experience. Inspired by TeamBuildr.
 github: https://github.com/joonhyoo/strength-app
-live: https://strength-app.hyuji.dev
+live: https://groundwork.hyuji.dev
 privacy: /groundwork/privacy/
 terms: /groundwork/terms/
 tags: [sveltekit, typescript, supabase]
