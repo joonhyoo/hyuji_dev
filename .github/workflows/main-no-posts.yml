@@ -1,0 +1,31 @@
+name: Keep blog posts off main
+
+# Blog posts live only on `blogs` (the deploy branch), so main stays free of them.
+# Fails any push or pull request to main that adds a post: main may hold only the
+# placeholder post (hello-world.md) the blog collection needs to build.
+# Merge main into blogs, never blogs into main.
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: No posts on main
+        run: |
+          # Every file under the blog folder except the placeholder post.
+          posts=$(git ls-files src/content/blog | grep -v -x 'src/content/blog/hello-world.md' || true)
+          if [ -n "$posts" ]; then
+            echo "::error::Blog posts belong on the blogs branch, not main. Remove these from main:"
+            echo "$posts"
+            exit 1
+          fi
+          echo "main has no blog posts."
