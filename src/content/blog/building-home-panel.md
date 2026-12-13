@@ -21,7 +21,7 @@ When I saw my use-cases, it became clear that I didn't need a permanent bar, but
 
 All I needed was a page to hold the tools, apps, and links I wanted to access! I knew I could build that much, so I got started. I had just seen YouTube's new homepage, so I copied their UI since thumbnails and titles lined up semantically with what I wanted. But after using it for a week, I realised it was too cluttered and the UX was weird.
 
-![YouTube's homepage, where every link has a large thumbnail](../../assets/blog/2026-12-13-youtube-homepage.png)
+![A YouTube-style homepage, where every link has a large thumbnail](../../assets/blog/2026-12-13-youtube-homepage.png)
 _The YouTube-style layout, with large thumbnails for every link_
 
 
