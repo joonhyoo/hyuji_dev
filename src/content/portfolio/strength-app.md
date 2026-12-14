@@ -1,6 +1,6 @@
 ---
 title: Groundwork
-summary: A Full-Stack PWA, built to replace traditional spreadsheets and paper. Serving as a digital platform for program delivery, workout tracking, and built with a focus on the user experience. Inspired by TeamBuildr.
+summary: A SvelteKit webapp for coaches, and a React Native mobile app for athletes. Built to replace traditional spreadsheets and paper for program delivery and workout tracking, with a focus on the user experience. Inspired by TeamBuildr.
 github: https://github.com/joonhyoo/strength-app
 live: https://groundwork.hyuji.dev
 tags: [sveltekit, typescript, tailwindcss, supabase, react-native, expo]
